@@ -23,4 +23,3 @@ If you're brave enough to use JESTER in its current state, please cite the follo
  pages={319}, 
  language={en} }
 ```
-# jester
