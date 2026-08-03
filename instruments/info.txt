@@ -1,0 +1,4 @@
+MIRI Imaging, NIRCam, and NIRISS sourced from https://svo2.cab.inta-csic.es/svo/theory/fps/index.php
+
+MIRI LRS, Spitzer, Hubble, and JWST Nirspec from https://www.star.bristol.ac.uk/exotic-ld-data/Sensitivity_files/
+
